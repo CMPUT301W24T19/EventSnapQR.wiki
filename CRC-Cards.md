@@ -1,18 +1,53 @@
+<table>
+  <tr style="text-align:center;">
+    <td colspan="2"><b>Organizer</b></td>
+  </tr>
+  <tr>
+    <td><b>Responsibilities</b></td>
+    <td><b>Collaborators</b></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
 
-| **Organizer** | |
-| ------------- | ------------- |
-| Responsibilities | Collaborators|
-|   |  |
-|   |  |
+<table>
+  <tr style="text-align:center;">
+    <td colspan="2"><b>Attendee</b></td>
+  </tr>
+  <tr>
+    <td><b>Responsibilities</b></td>
+    <td><b>Collaborators</b></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
 
-| **Attendee** | |
-| ------------- | ------------- |
-| Responsibilities | Collaborators|
-|   |  |
-|   |  |
-
-| **Administrator** | |
-| ------------- | ------------- |
-| Responsibilities | Collaborators|
-|   |  |
-|   |  |
+<table>
+  <tr style="text-align:center;">
+    <td colspan="2"><b>Administrator</b></td>
+  </tr>
+  <tr>
+    <td><b>Responsibilities</b></td>
+    <td><b>Collaborators</b></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table>

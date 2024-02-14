@@ -1,4 +1,6 @@
 
+| Organizer | |
+| ------------- | ------------- |
 | Responsibilities | Collaborators|
 | ------------- | ------------- |
 |   |  |

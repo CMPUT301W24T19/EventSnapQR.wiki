@@ -8,11 +8,15 @@
   </tr>
   <tr>
     <td></td>
-    <td></td>
+    <td>Attendee</td>
   </tr>
   <tr>
     <td></td>
+    <td>Administrator</td>
+  </tr>
+  <tr>
     <td></td>
+    <td>Event</td>
   </tr>
 </table>
 

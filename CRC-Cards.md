@@ -46,14 +46,13 @@
     <td>Generate unique promotion QR codes that link to an events details</td>
     <td></td>
   </tr>
-
 </table>
 
 <table>
   <tr style="text-align:center;">
     <td colspan="2"><b>Attendee</b></td>
   </tr>
-  <tr>
+  <tr style="text-align:center;">
     <td><b>Responsibilities</b></td>
     <td><b>Collaborators</b></td>
   </tr>

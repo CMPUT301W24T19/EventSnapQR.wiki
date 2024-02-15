@@ -3,7 +3,8 @@
     <td colspan="2"><b>Organizer</b></td>
   </tr>
   <tr>
-    <td><b>Responsibilities</b>Create new events
+    <td><b>Responsibilities</b></td>
+<td>Create new events
 Generate QR codes for attendee check-ins, and be able to reuse them
 Track real-time attendance across checked-in attendees
 Receive important milestone alerts
@@ -13,8 +14,8 @@ Share QR code images
 Track how many times an attendee has checked into an event
 Track the location of where users are checking in from (optional?)
 Generate unique promotion QR codes that link to an events details
-Login to the app to confirm organizer
-</td>
+Login to the app to confirm organizer</td>
+
 
 <text>
     <td><b>Collaborators</b></td>

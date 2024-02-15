@@ -96,7 +96,7 @@
 
 <table>
   <tr style="text-align:center;">
-    <td colspan="2"><b></b></td>
+    <td colspan="2"><b>Poster</b></td>
   </tr>
   <tr>
     <td><b>Responsibilities</b></td>

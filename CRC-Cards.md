@@ -3,7 +3,20 @@
     <td colspan="2"><b>Organizer</b></td>
   </tr>
   <tr>
-    <td><b>Responsibilities</b></td>
+    <td><b>Responsibilities</b>Create new events
+Generate QR codes for attendee check-ins, and be able to reuse them
+Track real-time attendance across checked-in attendees
+Receive important milestone alerts
+Send notifications to attendees
+Upload event posters to provide visual information to attendees
+Share QR code images
+Track how many times an attendee has checked into an event
+Track the location of where users are checking in from (optional?)
+Generate unique promotion QR codes that link to an events details
+Login to the app to confirm organizer
+</td>
+
+<text>
     <td><b>Collaborators</b></td>
   </tr>
   <tr>

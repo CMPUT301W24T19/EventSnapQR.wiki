@@ -1,6 +1,6 @@
 <table>
-  <tr style="text-align:center;">
-    <td colspan="2"><b>Organizer</b></td>
+  <tr>
+    <td colspan="2"><b style="text-align: center;">Organizer</b></td>
   </tr>
   <tr>
     <td><b>Responsibilities</b></td>
@@ -52,7 +52,7 @@
   <tr style="text-align:center;">
     <td colspan="2"><b>Attendee</b></td>
   </tr>
-  <tr style="text-align:center;">
+  <tr>
     <td><b>Responsibilities</b></td>
     <td><b>Collaborators</b></td>
   </tr>

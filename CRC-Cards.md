@@ -7,6 +7,34 @@
     <td><b>Collaborators</b></td>
   </tr>
   <tr>
+    <td>Create new events</td>
+    <td>Attendee</td>
+  </tr>
+  <tr>
+    <td>Generate QR codes for attendee check-ins, and be able to reuse them</td>
+    <td>Event</td>
+  </tr>
+  <tr>
+    <td>Track real-time attendance across checked-in attendees</td>
+    <td>Administrator</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
     <td></td>
     <td></td>
   </tr>

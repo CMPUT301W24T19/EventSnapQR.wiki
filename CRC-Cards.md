@@ -246,7 +246,7 @@
     <td>Organizer</td>
   </tr>
   <tr>
-    <td>Receive information</td>
+    <td>Receive information about real time attendance</td>
     <td>Administrator</td>
   </tr>
   <tr>

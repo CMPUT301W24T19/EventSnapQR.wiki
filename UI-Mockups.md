@@ -22,5 +22,24 @@
 # Browse Events
 ![browseEvents](https://github.com/CMPUT301W24T19/EventSnapQR/assets/117493883/29cc108e-b134-483e-843c-b3a7c2bff780)
 
+# Event Details
+![eventDetails](https://github.com/CMPUT301W24T19/EventSnapQR/assets/117493883/3a9e51f1-dedf-4b6f-93cb-a983efd16d8e)
 
+# Successful Event Sign-Up
+![successfulRSVP](https://github.com/CMPUT301W24T19/EventSnapQR/assets/117493883/1bcd93cb-8398-47e9-8d1b-48080a241d80)
+
+# My Events
+![myEvents](https://github.com/CMPUT301W24T19/EventSnapQR/assets/117493883/d2d782a0-5777-48d8-8d12-735fc94234ba)
+
+# Your Events
+![yourEvents](https://github.com/CMPUT301W24T19/EventSnapQR/assets/117493883/dfff8878-dc4e-48f3-88f9-450adb5a6589)
+
+# Real Time Attendance
+![realTimeAttendance](https://github.com/CMPUT301W24T19/EventSnapQR/assets/117493883/5882e702-d615-4256-9783-8176b367fe19)
+
+# Notifications
+![notifications](https://github.com/CMPUT301W24T19/EventSnapQR/assets/117493883/35017e56-0513-44b3-a22b-e44f4533a952)
+
+# Number of times an Attendee has checked in
+![numChecked](https://github.com/CMPUT301W24T19/EventSnapQR/assets/117493883/1dd79c87-49a4-4698-9a3f-fbf510fc09d4)
 

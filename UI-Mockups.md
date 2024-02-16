@@ -5,10 +5,11 @@
 ![scanQR](https://github.com/CMPUT301W24T19/EventSnapQR/assets/117493883/2125d9f1-64f4-4822-961d-2f42f02abb64)
 
 # Scan Successful
-![scanSuccessful](https://github.com/CMPUT301W24T19/EventSnapQR/assets/117493883/e40c08d2-0c9a-4b75-866f-e7c055b0ea65)
+![scanSuccessful](https://github.com/CMPUT301W24T19/EventSnapQR/assets/117493883/ea77372c-6956-4d61-b183-214243695f72)
 
-# User Information
-![userInfo](https://github.com/CMPUT301W24T19/EventSnapQR/assets/117493883/0a178057-74e2-4de5-88d8-6b0cd1ff8336)
+# User Profile
+![userProfile](https://github.com/CMPUT301W24T19/EventSnapQR/assets/117493883/33ab078a-3f82-4165-98d0-6bbe83ca84ea)
+
 
 # Organize New Event
 ![organizeEvent](https://github.com/CMPUT301W24T19/EventSnapQR/assets/117493883/8f143b1b-8c48-4b91-9ab6-07ac23b2f061)
@@ -37,9 +38,24 @@
 # Real Time Attendance
 ![realTimeAttendance](https://github.com/CMPUT301W24T19/EventSnapQR/assets/117493883/5882e702-d615-4256-9783-8176b367fe19)
 
-# Notifications
+# Notification Fragment
 ![notifications](https://github.com/CMPUT301W24T19/EventSnapQR/assets/117493883/35017e56-0513-44b3-a22b-e44f4533a952)
 
-# Number of times an Attendee has checked in
+# Attendee Information Fragment
 ![numChecked](https://github.com/CMPUT301W24T19/EventSnapQR/assets/117493883/1dd79c87-49a4-4698-9a3f-fbf510fc09d4)
+
+# Admin Homepage
+![adminMode](https://github.com/CMPUT301W24T19/EventSnapQR/assets/117493883/24d01e7c-fb98-461a-af32-e85190eb9294)
+
+# Browse User Profiles as Admin
+![adminUserProfiles](https://github.com/CMPUT301W24T19/EventSnapQR/assets/117493883/8ae84fa3-cc24-4510-96bc-30566517495f)
+
+# Browse Events as Admin
+![adminBrowseEvents](https://github.com/CMPUT301W24T19/EventSnapQR/assets/117493883/897655c8-d902-4be9-b23d-a36627ca6949)
+
+# Browse Images as Admin
+![adminUserProfiles](https://github.com/CMPUT301W24T19/EventSnapQR/assets/117493883/06247130-9e5e-429e-a1bc-9249d9b8561a)
+
+# View Image in Fullscreen
+![viewImage](https://github.com/CMPUT301W24T19/EventSnapQR/assets/117493883/9effb69a-d807-418d-967d-190bace641b4)
 

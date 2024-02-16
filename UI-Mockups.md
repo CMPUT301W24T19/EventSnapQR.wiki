@@ -1,5 +1,5 @@
 # Main Page
-![mainPage](https://github.com/CMPUT301W24T19/EventSnapQR/assets/117493883/ef09fb93-6e84-426d-aed4-ef6ee26c8400)
+![mainPage](https://github.com/CMPUT301W24T19/EventSnapQR/assets/117493883/dd346c16-1622-4caa-9d9f-6802ac257516)
 
 # Scan QR Code
 ![scanQR](https://github.com/CMPUT301W24T19/EventSnapQR/assets/117493883/2125d9f1-64f4-4822-961d-2f42f02abb64)

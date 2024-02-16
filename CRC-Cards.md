@@ -80,7 +80,7 @@
   </tr>
   <tr>
     <td>Update their profile information</td>
-    <td></td>
+    <td>Geolocation Adapter</td>
   </tr>
   <tr>
     <td>View event details and announcements</td>

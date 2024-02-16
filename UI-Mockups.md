@@ -1,4 +1,5 @@
 # Full Mockup
+[Project Part 2 Diagrams.pdf](https://github.com/CMPUT301W24T19/EventSnapQR/files/14316244/Project.Part.2.Diagrams.pdf)
 
 
 # Main Page

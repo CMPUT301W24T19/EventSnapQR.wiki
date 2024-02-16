@@ -1,3 +1,6 @@
+# Full Mockup
+
+
 # Main Page
 ![mainPage](https://github.com/CMPUT301W24T19/EventSnapQR/assets/117493883/dd346c16-1622-4caa-9d9f-6802ac257516)
 

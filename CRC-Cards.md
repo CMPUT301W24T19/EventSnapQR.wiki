@@ -1,3 +1,4 @@
+# Organizer Card
 <table>
   <tr>
     <td colspan="2"><b style="text-align: center;">Organizer</b></td>
@@ -54,8 +55,9 @@
     <td>Represent an organiser</td>
     <td></td>
   </tr>
-</table>
+</table> <br> <br>
 
+# Attendee Card
 <table>
   <tr>
     <td colspan="2"><b>Attendee</b></td>
@@ -96,8 +98,9 @@
     <td>Represent an attendee</td>
     <td></td>
   </tr>
-</table>
+</table> <br> <br>
 
+# Administrator Card
 <table>
   <tr>
     <td colspan="2"><b>Administrator</b></td>
@@ -118,8 +121,9 @@
     <td>Be able to browse and remove images</td>
     <td>Event</td>
   </tr>
-</table>
+</table> <br> <br>
 
+# Event Card
 <table>
   <tr>
     <td colspan="2"><b>Event</b></td>
@@ -164,9 +168,9 @@
     <td>Represent an event</td>
     <td></td>
   </tr>
-</table>
+</table> <br> <br>
 
-
+# QR Code Card
 <table>
   <tr>
     <td colspan="2"><b>QR Code</b></td>
@@ -191,8 +195,9 @@
     <td></td>
     <td>Camera</td>
   </tr>
-</table>
+</table> <br> <br>
 
+# User Profile Card
 <table>
   <tr>
     <td colspan="2"><b>User Profile</b></td>
@@ -221,8 +226,9 @@
     <td>Represent a user</td>
     <td></td>
   </tr>
-</table>
+</table> <br> <br>
 
+# Event Dashboard Card
 <table>
   <tr>
     <td colspan="2"><b>Event Dashboard</b></td>
@@ -246,8 +252,10 @@
   <tr>
     <td>Represent a dashboard</td>
     <td>Event</td>
-  </tr>
+  </tr> 
+<table><br> <br>
 
+# Geolocation Adapter Card
 <table>
   <tr>
     <td colspan="2"><b>Geolocation Adapter</b></td>
@@ -264,8 +272,9 @@
     <td>Represent a map</td>
     <td>Attendee</td>
   </tr>
-</table>
+</table> <br><br>
 
+# Notification Card
 <table>
   <tr>
     <td colspan="2"><b>Notification</b></td>
@@ -282,8 +291,9 @@
     <td>Alert attendees of a given message</td>
     <td>Attendee</td>
   </tr>
-</table>
+</table> <br> <br>
 
+# Camera Card
 <table>
   <tr>
     <td colspan="2"><b>Camera</b></td>
@@ -304,8 +314,9 @@
     <td>Update event attendance</td>
     <td>Event</td>
   </tr>
-</table>
+</table> <br> <br>
 
+# Event Array Adapter Card
 <table>
   <tr>
     <td colspan="2"><b>Event Array Adapter</b></td>
@@ -330,8 +341,9 @@
     <td></td>
     <td>Administrator</td>
   </tr>
-</table>
+</table> <br> <br>
 
+# Firebase Card
 <table>
   <tr>
     <td colspan="2"><b>Firebase</b></td>

@@ -1,4 +1,5 @@
 # Full Mockup
+![Project Part 2 Diagrams](https://github.com/CMPUT301W24T19/EventSnapQR/assets/93278644/93d8845f-c27b-47a1-b46b-8226ae8afabb)
 
 # Main Page
 ![mainPage](https://github.com/CMPUT301W24T19/EventSnapQR/assets/117493883/dd346c16-1622-4caa-9d9f-6802ac257516)

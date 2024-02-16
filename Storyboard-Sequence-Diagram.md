@@ -1,1 +1,1 @@
-DIAGRAM TO BE POSTED
+The following diagram is the tentative flow of EventSnapQR for Project Part 2. The dotted lines represent the requirements/user stories that are fulfilled with that mockup.

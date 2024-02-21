@@ -197,10 +197,10 @@
   </tr>
 </table> <br> <br>
 
-# User Profile Card
+# User Card
 <table>
   <tr>
-    <td colspan="2"><b>User Profile</b></td>
+    <td colspan="2"><b>User</b></td>
   </tr>
   <tr>
     <td><b>Responsibilities</b></td>

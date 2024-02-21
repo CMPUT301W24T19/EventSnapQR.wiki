@@ -1,3 +1,34 @@
+# User Card
+<table>
+  <tr>
+    <td colspan="2"><b>User</b></td>
+  </tr>
+  <tr>
+    <td><b>Responsibilities</b></td>
+    <td><b>Collaborators</b></td>
+  </tr>
+  <tr>
+    <td>Have a unique profile id</td>
+    <td>Attendee</td>
+  </tr>
+  <tr>
+    <td>Have a profile</td>
+    <td>Organizer</td>
+  </tr>
+  <tr>
+    <td>Generate a profile picture if need be</td>
+    <td>Administrator</td>
+  </tr>
+  <tr>
+    <td>Enable disable geolocation tracking</td>
+    <td>Geolocation Adapter</td>
+  </tr>
+  <tr>
+    <td>Represent a user</td>
+    <td></td>
+  </tr>
+</table> <br> <br>
+
 # Organizer Card
 <table>
   <tr>
@@ -194,37 +225,6 @@
   <tr>
     <td></td>
     <td>Camera</td>
-  </tr>
-</table> <br> <br>
-
-# User Card
-<table>
-  <tr>
-    <td colspan="2"><b>User</b></td>
-  </tr>
-  <tr>
-    <td><b>Responsibilities</b></td>
-    <td><b>Collaborators</b></td>
-  </tr>
-  <tr>
-    <td>Have a unique profile id</td>
-    <td>Attendee</td>
-  </tr>
-  <tr>
-    <td>Have a profile</td>
-    <td>Organizer</td>
-  </tr>
-  <tr>
-    <td>Generate a profile picture if need be</td>
-    <td>Administrator</td>
-  </tr>
-  <tr>
-    <td>Enable disable geolocation tracking</td>
-    <td>Geolocation Adapter</td>
-  </tr>
-  <tr>
-    <td>Represent a user</td>
-    <td></td>
   </tr>
 </table> <br> <br>
 

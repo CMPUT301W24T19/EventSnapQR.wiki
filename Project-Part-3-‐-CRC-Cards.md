@@ -1,1 +1,1 @@
-Here are updated CRC cards that reflect our project part 3 submission.
+Here are updated CRC cards that reflect our Project Part 3 submission.

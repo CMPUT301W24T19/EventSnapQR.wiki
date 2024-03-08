@@ -87,7 +87,11 @@
     <td></td>
   </tr>
   <tr>
-    <td>Represent an organiser</td>
+    <td>Represent an organizer</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Optionally limit the number of attendees that can sign up for an event.</td>
     <td></td>
   </tr>
 </table> <br> <br>
@@ -119,14 +123,26 @@
   </tr>
   <tr>
     <td>View event details and announcements</td>
-    <td></td>
+    <td>Organizer</td>
   </tr>
   <tr>
     <td>Receive notifications</td>
+    <td>Event Dashboard Card</td>
+  </tr>
+  <tr>
+    <td>Represents an attendee</td>
     <td></td>
   </tr>
   <tr>
-    <td>Represent an attendee</td>
+    <td>Sign up to attend an event from the event details.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Browse event posters/event details of other events</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Know what events they signed up for currently and in the future</td>
     <td></td>
   </tr>
 </table> <br> <br>
@@ -181,7 +197,7 @@
   </tr>
   <tr>
     <td>Store its own location</td>
-    <td></td>
+    <td>Event Dashboard Card</td>
   </tr>
   <tr>
     <td>Distribute announcements to attendees</td>
@@ -197,6 +213,10 @@
   </tr>
   <tr>
     <td>Represent an event</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Manage event sign-ups and capacity limits</td>
     <td></td>
   </tr>
 </table> <br> <br>

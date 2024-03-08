@@ -1,1 +1,0 @@
-Here we will post updates regarding our sprints. This includes what is planned each week in terms of user stories, and who is working on them.

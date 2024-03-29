@@ -393,3 +393,43 @@
     <td>QR Code</td>
   </tr>
 </table>
+
+<table>
+  <tr><td colspan="2"><b>Loading State Adapter</b></td></tr>
+  <tr><td><b>Responsibilities</b></td><td><b>Collaborators</b></td></tr>
+  <tr><td>Display a loading indicator while data is being fetched</td><td>UI Components</td></tr>
+  <tr><td>Hide loading indicator once data is loaded</td><td>Firebase</td></tr>
+</table>
+<br>
+
+<table>
+  <tr><td colspan="2"><b>Geolocation Service</b></td></tr>
+  <tr><td><b>Responsibilities</b></td><td><b>Collaborators</b></td></tr>
+  <tr><td>Fetch current geolocation data</td><td>Organizer, Event</td></tr>
+  <tr><td>Provide geolocation data to events for check-ins</td><td>Event</td></tr>
+</table>
+<br>
+
+<table>
+  <tr><td colspan="2"><b>Data Repository</b></td></tr>
+  <tr><td><b>Responsibilities</b></td><td><b>Collaborators</b></td></tr>
+  <tr><td>Perform CRUD operations on events, users, etc.</td><td>Firebase</td></tr>
+  <tr><td>Provide a clean API for data operations to the rest of the application</td><td>User, Event, Organizer</td></tr>
+</table>
+<br>
+
+<table>
+  <tr><td colspan="2"><b>Authentication Manager</b></td></tr>
+  <tr><td><b>Responsibilities</b></td><td><b>Collaborators</b></td></tr>
+  <tr><td>Handle user login and logout</td><td>Firebase Authentication</td></tr>
+  <tr><td>Manage user sessions</td><td>User</td></tr>
+</table>
+<br>
+
+<table>
+  <tr><td colspan="2"><b>Notification Manager</b></td></tr>
+  <tr><td><b>Responsibilities</b></td><td><b>Collaborators</b></td></tr>
+  <tr><td>Send notifications to users</td><td>Organizer, Attendee</td></tr>
+  <tr><td>Manage notification preferences</td><td>User</td></tr>
+</table>
+<br>

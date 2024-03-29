@@ -23,6 +23,3 @@ EventSnapQR is an event planning application developed for Android. It features 
 - [Project Part 3 - UI Mockups](https://github.com/CMPUT301W24T19/EventSnapQR/wiki/Project-Part-3-%E2%80%90-UI-Mockups)
 - [Project Part 3 - UML Class Diagram](https://github.com/CMPUT301W24T19/EventSnapQR/wiki/Project-Part-3-‐-UML-Class-Diagram)
 - [Project Part 4 - CRC Cards](https://github.com/CMPUT301W24T19/EventSnapQR/wiki/Project-Part-3-%E2%80%90-CRC-Cards)
-- [Project Part 4 - Storyboard Sequence Diagram](https://github.com/CMPUT301W24T19/EventSnapQR/wiki/Project-Part-3-%E2%80%90-Storyboard-Sequence-Diagram)
-- [Project Part 4 - UI Mockups](https://github.com/CMPUT301W24T19/EventSnapQR/wiki/Project-Part-3-%E2%80%90-UI-Mockups)
-- [Project Part 4 - UML Class Diagram](https://github.com/CMPUT301W24T19/EventSnapQR/wiki/Project-Part-3-‐-UML-Class-Diagram)

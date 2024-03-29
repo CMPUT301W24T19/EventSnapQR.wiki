@@ -394,6 +394,7 @@
   </tr>
 </table>
 
+# Loading State Adapter Card
 <table>
   <tr><td colspan="2"><b>Loading State Adapter</b></td></tr>
   <tr><td><b>Responsibilities</b></td><td><b>Collaborators</b></td></tr>
@@ -402,6 +403,7 @@
 </table>
 <br>
 
+# Geolocation Service Card
 <table>
   <tr><td colspan="2"><b>Geolocation Service</b></td></tr>
   <tr><td><b>Responsibilities</b></td><td><b>Collaborators</b></td></tr>
@@ -410,14 +412,7 @@
 </table>
 <br>
 
-<table>
-  <tr><td colspan="2"><b>Data Repository</b></td></tr>
-  <tr><td><b>Responsibilities</b></td><td><b>Collaborators</b></td></tr>
-  <tr><td>Perform CRUD operations on events, users, etc.</td><td>Firebase</td></tr>
-  <tr><td>Provide a clean API for data operations to the rest of the application</td><td>User, Event, Organizer</td></tr>
-</table>
-<br>
-
+# Authentication Manager Card
 <table>
   <tr><td colspan="2"><b>Authentication Manager</b></td></tr>
   <tr><td><b>Responsibilities</b></td><td><b>Collaborators</b></td></tr>
@@ -426,6 +421,7 @@
 </table>
 <br>
 
+# Notification Manager Card
 <table>
   <tr><td colspan="2"><b>Notification Manager</b></td></tr>
   <tr><td><b>Responsibilities</b></td><td><b>Collaborators</b></td></tr>

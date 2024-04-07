@@ -39,9 +39,6 @@ Individual Contributions:
         Enhanced the BrowseEventFragment to display items directly from the database.
         Contributed to UI/UX improvements by updating fragment names for consistency and addressing navigation issues.
 
-    WilliamGuo2002:
-        Contributed to the initial setup and configuration of navigation and XML fragment fixes.
-
 Looking Forward:
 
 As we move into the next sprint, we will continue to build upon the solid foundation we've established this week. Our focus will be on enhancing user engagement through improved event discovery and participation features, further optimizing our Firebase integration for performance and reliability, and continuing to refine our UI/UX to meet our users' needs.

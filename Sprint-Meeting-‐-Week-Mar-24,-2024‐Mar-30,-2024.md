@@ -9,7 +9,7 @@ Major Achievements
     Notification System Improvements: The team made strides in refining the notification system, fixing bugs related to back buttons, enabling/disabling notifications, and ensuring that clicking on a notification takes users to the event details.
     Gradle and Dependency Fixes: Efforts were made to resolve issues with Gradle, ensuring smoother builds and functionality enhancements.
 
-Individual Contributions
+## Individual Contributions and user stories
 
     ben:
         Led several UI and functionality enhancements, including fixes in organize user info, Gradle fixes, UI cleanups, and event management enhancements. Contributed significantly to integrating location features and refining the manage event activity.
@@ -18,7 +18,7 @@ Individual Contributions
     maurius:
         Played a key role in UI adjustments, notification system improvements, and fixing various UI-related bugs. Contributions also included enhancing the organization of events and polishing the user info activity.
     joseph:
-        Contributed to the project by fixing UI bugs, enhancing the loading state when fetching events, and integrating latitude and longitude into the event class for better geolocation functionality.
+        Contributed to the project by fixing UI bugs, enhancing the loading state when fetching events, and integrating latitude and longitude into the event class for better geolocation functionality. (US 03.02.01)
     tareq:
         Focused on the development and integration of map features, including the addition of manifest and Gradle dependencies for map functionality, which is crucial for the event organization feature.
 

@@ -1,4 +1,4 @@
-Week Mar 10, 2024‐Mar 16, 2024 Sprint Meeting
+# Week Mar 10, 2024‐Mar 16, 2024 Sprint Meeting
 
 This week, our team focused on enhancing the event management and organization features within our application. We introduced significant improvements to the QR code functionality, event organization, and user experience. Below is a summary of the key achievements along with individual contributions from the team members.
 Major Achievements

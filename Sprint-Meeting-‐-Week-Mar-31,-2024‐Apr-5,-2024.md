@@ -9,7 +9,7 @@ Key Achievements
     QR Code and Testing Enhancements: The team refined QR code validation, ensuring codes start with a specific prefix for verification and implementing user stories related to QR scanning and test completions for a more robust system.
     Performance and Functionality Fixes: Small fixes were applied to QR check-in validation, and performance improvements were made by removing unnecessary loading screens and fixing issues with the attendee map functionality.
 
-Individual Contributions
+## Individual Contributions and user stories
 
     bstahl9:
         Led the UI colour overhaul, added location input to organized events, and implemented several small fixes to enhance the application's usability and stability. Contributions also included input validation tweaks and enhancements to the event browsing functionality.
@@ -18,7 +18,7 @@ Individual Contributions
     Mjcs99:
         Played a crucial role in testing and implementing user stories related to QR scanning, contributing to the application's robustness. Also made UI additions and fixed map fragment zoom issues, enhancing the user experience.
     joseph8071:
-        Enhanced the location functionality by adding location input with a map pop-up for organized events, contributing to a more interactive and user-friendly event organization process.
+        Enhanced the location functionality by adding location input with a map pop-up for organized events, contributing to a more interactive and user-friendly event organization process. (US 03.02.01, US 01.09.01, US 01.09.01)
     tareqansari:
         Contributed to the application's functionality by ensuring the attendee map works correctly, improving the user's navigational experience during events.
 

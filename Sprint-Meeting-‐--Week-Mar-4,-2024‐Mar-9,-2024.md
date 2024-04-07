@@ -1,31 +1,49 @@
 # Week Mar 4, 2024-Mar 9, 2024:
-# Week Summary:
-This week, our team has made significant strides in enhancing the functionality, user experience, and reliability of our application. We've successfully merged numerous pull requests, focusing on a wide range of improvements from backend optimizations to frontend user interface enhancements. Below, we highlight the major accomplishments of our sprint.
-## Key Achievements:
-### Firebase and Database Enhancements:
-* Implemented a new Firebase controller for unique event names and fixed previous controller errors, significantly improving our backend's reliability and performance.
-* Added functionality for organizing events, including adding events to the database with QR code integration and ensuring unique event checks to prevent duplicates.
-* Improved data fetching with the removal of flickering and the addition of a loading state, enhancing the user experience during data-intensive operations.
+Weekly Sprint Meeting Highlights
 
-### User Interface and Experience Improvements:
-* Refined the sign-up page by replacing prefilled fields with hints, making the interface cleaner and more user-friendly.
-* Implemented admin mode, allowing for enhanced control and management capabilities within the app.
-* Enhanced event browsing by displaying event names instead of IDs, improving user navigation and interaction with event listings.
+This week, our team has made significant progress across various aspects of our project, demonstrating our commitment to enhancing functionality, improving user experience, and ensuring the robustness of our application. Below is a summary of the major accomplishments we've achieved during this sprint.
+Major Accomplishments
 
-### Profile and Event Management:
-* Enabled users to upload profile pictures, with Firebase Controller now handling profile picture URIs, and introduced a default naming convention for profile pictures based on user initials.
-* Developed functionality for viewing, adding, and deleting events, including the ability for admins to browse event details directly.
-* Introduced QR code functionalities, including QR code generation for events, saving to devices, and a QR scanner for attendee check-ins.
+    Enhanced Event Management and Browsing
+        Implemented unique event checks to avoid duplicates.
+        Improved the admin mode, allowing for better management and browsing of events.
+        Organized events now attempt to add to the database, including QR code generation and handling.
+        Admin browse events feature now leads directly to event details, enhancing the admin's ability to manage events efficiently.
 
-### Optimizations and Bug Fixes:
-* Addressed and fixed various bugs, including admin button bugs, event creation issues, and UI inconsistencies, leading to a more stable and consistent app experience.
-* Implemented several backend optimizations, including changes to FirebaseController variables and the addition of delete user functionality with cascade deletion for organized events.
+    User Interface and Experience Improvements
+        Refined the sign-up page by replacing prefilled fields with hints, improving user onboarding.
+        Fixed various UI elements, including flickering issues and loading states, to enhance the overall user experience.
+        Implemented a more consistent UI across different parts of the application.
 
-### Testing and Documentation:
-* Added tests for new features and functionalities, ensuring reliability and robustness through thorough testing protocols.
-* Enhanced documentation and code cleanliness, removing unused code and adding necessary comments for better maintainability.
+    Firebase and Database Enhancements
+        Developed a Firebase controller for better data management and implemented methods for adding subcollections.
+        Fixed several Firebase controller errors and edited variables for improved data handling.
+        Added functionality for users to upload profile pictures, including default initials for profiles without a picture.
 
-## Next week goals:
-1. Focusing on further enhancing user experience
-2. Expanding our feature set, and continuing to refine our application's performance and stability. 
+    QR Code Functionality
+        Worked extensively on QR code functionality, including generation, saving to the device, and implementing a QR scanner.
+        Enhanced event check-in process with QR codes, ensuring a smoother experience for event attendees.
 
+    User Profile and Authentication
+        Linked user information to the user information page, allowing for a more personalized experience.
+        Implemented features for editing user profiles and deleting user accounts, including cascading deletions for organized events by the user.
+        Added a valid email checker during sign-up to ensure data integrity.
+
+    Testing and Documentation
+        Added tests for various functionalities, including event models and user stories, to ensure reliability.
+        Implemented organize event tests and fixed bugs in existing tests to maintain code quality.
+        Enhanced documentation and cleaned up unused code, improving maintainability.
+
+Individual Contributions
+
+    Mjcs99: Led the development of Firebase controller enhancements, admin mode implementation, and QR code functionality. Also focused on unique event checks and fixing various bugs.
+
+    bstahl9: Focused on improving the user interface, including sign-up page refinements and event management features. Also contributed to database enhancements and fixed several bugs.
+
+    joseph8071: Worked on Firebase and database improvements, including loading states and error handling. Implemented user profile deletion and cascading deletions for organized events.
+
+    n3vin2: Enhanced user profile functionality with profile picture uploads and default initials. Also contributed to event management features and fixed various bugs.
+
+    tareqansari: Focused on QR code functionality, including generation, saving, and scanning. Also implemented default initials for user profiles without a picture.
+
+This week's sprint has seen our team make substantial progress across all fronts of the project, setting a solid foundation for future developments. Our focus on enhancing user experience, improving data management, and ensuring the robustness of our application has led to a productive sprint. We look forward to continuing this momentum in the upcoming week.

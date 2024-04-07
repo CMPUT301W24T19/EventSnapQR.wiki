@@ -8,7 +8,7 @@ Major Achievements
     User Interface Improvements: The sign-up page has been updated to reflect the same input fields as those in the organize event page, creating a consistent user experience. Furthermore, the QR page setup has been initiated, laying the groundwork for a seamless event check-in process.
     Event Management Enhancements: The ManageEventFragment (previously known as YourEventFragment) is now fully populated with relevant event details, improving the management experience for event organizers. Attendee check-in processes have also been refined for efficiency and ease.
 
-Individual Contributions
+## Individual Contributions and user stories
 
     nevin:
         Focused on QR code functionality, adding the ability to reuse QR codes and introducing a time attribute onto events to enhance event organization and management.

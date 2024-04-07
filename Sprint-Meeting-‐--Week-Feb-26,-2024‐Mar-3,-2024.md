@@ -17,7 +17,7 @@ Major Achievements:
         Removed redundant codes and interfaces, streamlining the codebase for better maintainability and performance.
         Addressed dependencies and Firebase controller issues, ensuring a smoother user experience and reliable data management.
 
-Individual Contributions:
+## Individual Contributions and user stories:
 
     Mjcs99:
         Led the implementation of the sign-up feature, unique user IDs, and login functionality.
@@ -30,9 +30,9 @@ Individual Contributions:
         Addressed navigation and fragment management, including fixing duplicate fragments and adding new fragments.
 
     Joseph8071:
-        Developed the Profile Adapter and Admin Browse Profiles functionality.
-        Implemented the admin browse events page and navigation, along with fixing admin mode functionalities.
-        Contributed to the event management enhancements, including admin browser images functionality.
+        Developed the Profile Adapter and Admin Browse Profiles functionality. (US 04.05.01)
+        Implemented the admin browse events page and navigation, along with fixing admin mode functionalities. (US 04.04.01)
+        Contributed to the event management enhancements, including admin browser images functionality. (US 01.02.01, US 04.03.01)
 
     Bstahl9:
         Worked on refining the UI/UX, including removing the role interface and linking main activity to user profile activity.

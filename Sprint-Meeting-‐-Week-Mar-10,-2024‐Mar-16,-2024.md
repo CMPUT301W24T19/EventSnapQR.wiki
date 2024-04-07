@@ -17,6 +17,6 @@ Individual Contributions
     ben:
         Led the effort in aligning the user interface across different components of the app by updating the sign-up page to match the organize event page. Also contributed to the QR page setup and refined the attendee check-in process, in addition to populating the ManageEventFragment with detailed event information.
      joseph:
-         Worked on QR page UI helped with navigation. 
+         Worked on QR page UI helped with navigation. (US 01.06.01, US 01.07.01, US 01.01.02, US 01.01.01)
 
 This week's progress reflects our team's commitment to improving the functionality and user experience of our application. By focusing on QR code enhancements, event organization features, and user interface improvements, we have made significant strides towards creating a more user-friendly and efficient event management platform. We look forward to continuing this momentum and tackling more challenges in the upcoming sprints.

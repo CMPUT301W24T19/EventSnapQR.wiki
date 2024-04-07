@@ -34,13 +34,13 @@ Major Accomplishments
         Implemented organize event tests and fixed bugs in existing tests to maintain code quality.
         Enhanced documentation and cleaned up unused code, improving maintainability.
 
-Individual Contributions
+## Individual Contributions and user stories
 
     Mjcs99: Led the development of Firebase controller enhancements, admin mode implementation, and QR code functionality. Also focused on unique event checks and fixing various bugs.
 
     bstahl9: Focused on improving the user interface, including sign-up page refinements and event management features. Also contributed to database enhancements and fixed several bugs.
 
-    joseph8071: Worked on Firebase and database improvements, including loading states and error handling. Implemented user profile deletion and cascading deletions for organized events.
+    joseph8071: Worked on Firebase and database improvements, including loading states and error handling. Implemented user profile deletion and cascading deletions for organized events. (US 04.02.01)
 
     n3vin2: Enhanced user profile functionality with profile picture uploads and default initials. Also contributed to event management features and fixed various bugs.
 

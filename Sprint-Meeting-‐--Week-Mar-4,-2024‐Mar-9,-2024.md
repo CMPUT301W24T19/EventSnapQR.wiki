@@ -31,7 +31,7 @@ This week, we worked on various issues ranging from front end user interface gli
 
 ## Individual Contributions and user stories
 
-    Mjcs99: 
+    Mjcs99/Mkrit419: 
          - US 02.01.01
          - Worked on admin mode and authentication
          - QR code check-ins via event filters US 02.01.01

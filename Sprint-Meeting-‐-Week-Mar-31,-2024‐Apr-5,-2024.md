@@ -24,9 +24,11 @@ This week our team added finishing touches to the project to ensure everything i
         - UI Mockups
         - I worked on polishing just about every user story, ensure they were completed properly
     n3vin2:
-        Focused on improving event management features, including better loading screens and sorting events by name in the admin browse section. Also worked on QR code functionality enhancements and added prefix verification to QR codes for improved security.
-    Mjcs99:
-        Played a crucial role in testing and implementing user stories related to QR scanning, contributing to the application's robustness. Also made UI additions and fixed map fragment zoom issues, enhancing the user experience.
+        - Refactored reusing QR
+        - Fixed loading screens
+        - Refactored certain fragments so that they are activities
+        - Added more sorting
+        - Fixed some issues in manage events
     joseph8071:
         Enhanced the location functionality by adding location input with a map pop-up for organized events, contributing to a more interactive and user-friendly event organization process. (US 03.02.01, US 01.09.01, US 01.09.01)
     tareqansari:

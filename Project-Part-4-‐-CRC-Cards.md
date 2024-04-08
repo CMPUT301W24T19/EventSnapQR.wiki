@@ -164,35 +164,15 @@
     <td>Attendee</td>
   </tr>
   <tr>
-    <td>Have a dashboard for event details</td>
-    <td>QR Code</td>
-  </tr>
-  <tr>
-    <td>Update the dashboard in real time</td>
+    <td></td>
     <td>Geolocation Adapter</td>
   </tr>
   <tr>
-    <td>Store its own location</td>
+    <td></td>
     <td>Manage Event Card</td>
   </tr>
   <tr>
-    <td>Distribute announcements to attendees</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Distribute event poster</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Generate a poster for itself</td>
-    <td></td>
-  </tr>
-  <tr>
     <td>Represent an event</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Manage event sign-ups and capacity limits</td>
     <td></td>
   </tr>
 </table> <br> <br>

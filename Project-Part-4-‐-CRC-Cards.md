@@ -27,13 +27,7 @@
     <td>Represent a user</td>
     <td></td>
   </tr>
-  <tr>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
-  </tr>
+
 </table> <br>
 # MainActivity Card
 <table>
@@ -306,26 +300,26 @@
   </tr>
 </table> <br> <br>
 
-# Administrator Card
+# FirebaseController Card
 <table>
   <tr>
-    <td colspan="2"><b>Administrator</b></td>
+    <td colspan="2"><b>FirebaseController</b></td>
   </tr>
   <tr>
     <td><b>Responsibilities</b></td>
     <td><b>Collaborators</b></td>
   </tr>
   <tr>
-    <td>Be able to browse and remove events</td>
-    <td>Organizer</td>
+    <td>Control adding and recieving peristent data</td>
+    <td>MainActivity</td>
   </tr>
   <tr>
-    <td>Be able to browse and remove profiles</td>
-    <td>Attendees</td>
+    <td></td>
+    <td>MangeEventActivity</td>
   </tr>
   <tr>
-    <td>Be able to browse and remove images</td>
-    <td>Event</td>
+    <td></td>
+    <td>BrowseEventsActivity</td>
   </tr>
 </table> <br> <br>
 

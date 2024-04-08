@@ -1,4 +1,4 @@
-<b>User Card</b>
+<h1><b>User Card</b></h>
 <table>
   <tr>
     <td colspan="2"><b>User</b></td>
@@ -51,7 +51,7 @@
     <td></td>
   </tr>
 </table> <br>
-# ScanQRActivity Card
+<h1><b>ScanQRActivity Card</b></h>
 <table>
   <tr>
     <td colspan="2"><b>ScanQRActivity</b></td>
@@ -70,7 +70,7 @@
   </tr>
 
 </table> <br> <br>
-# EventDetailFragment Card
+<h1><b>EventDetailFragment Card</b></h>
 <table>
   <tr>
     <td colspan="2"><b>EventDetailFragment</b></td>
@@ -99,15 +99,8 @@
     <td></td>
     <td>FirebaseController</td>
   </tr>
-  <tr>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
-  </tr>
 </table> <br> <br>
-# OrganizeAnEventFragment Card
+<h1><b>OrganizeAnEventFragment Card</b></h>
 <table>
   <tr>
     <td colspan="2"><b style="text-align: center;">Organizer</b></td>
@@ -136,17 +129,10 @@
     <td>Send notifications to attendees</td>
     <td></td>
   </tr>
-  <tr>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td></td>
-  </tr>
+
   
 </table> <br> <br>
-# UserInfoActivity Card
+<h1><b>UserInfoActivity Card</b></h>
 <table>
   <tr>
     <td colspan="2"><b>UserInfoActivity</b></td>
@@ -177,7 +163,7 @@
   </tr>
 
 </table> <br>
-# BrowseEventsActivity Card
+<h1><b>BrowseEventsActivity Card</b></h>
 <table>
   <tr>
     <td colspan="2"><b>BrowseEventsActivity</b></td>
@@ -208,6 +194,7 @@
   </tr>
 
 </table> <br>
+
 # Attendee Card
 <table>
   <tr>

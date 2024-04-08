@@ -27,6 +27,27 @@
     <td>Represent a user</td>
     <td></td>
   </tr>
+ <h1><b>AdminModeMainPage Card</b></h>
+<table>
+  <tr>
+    <td colspan="2"><b>AdminModeMainPage</b></td>
+  </tr>
+  <tr>
+    <td><b>Responsibilities</b></td>
+    <td><b>Collaborators</b></td>
+  </tr>
+  <tr>
+    <td>Host Admin Mode</td>
+    <td>AdminModeBrowseEvents</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>AdminModeBrowseProfiles</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>AdminModeBrowseImages</td>
+  </tr>
 
 </table> <br>
 <h1><b>MainActivity Card</b></h>

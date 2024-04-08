@@ -36,7 +36,7 @@
   </tr>
 </table> <br> <br>
 
-# Organizer Card
+# OrganizeAnEventFragment Card
 <table>
   <tr>
     <td colspan="2"><b style="text-align: center;">Organizer</b></td>
@@ -47,18 +47,18 @@
   </tr>
   <tr>
     <td>Create new events</td>
-    <td>Attendee</td>
+    <td>OrganizeAnEventActivity</td>
   </tr>
   <tr>
     <td>Generate QR codes for attendee check-ins, and be able to reuse them</td>
     <td>Event</td>
   </tr>
   <tr>
-    <td>Track real-time attendance across checked-in attendees</td>
-    <td>Administrator</td>
+    <td>Upload Event posters</td>
+    <td>MapFragment</td>
   </tr>
   <tr>
-    <td>Receive important milestone alerts</td>
+    <td></td>
     <td>Geolocation Adapter</td>
   </tr>
   <tr>
@@ -66,37 +66,14 @@
     <td></td>
   </tr>
   <tr>
-    <td>Upload event posters to provide visual information to attendees</td>
+    <td></td>
     <td></td>
   </tr>
   <tr>
-    <td>Share QR code images</td>
+    <td></td>
     <td></td>
   </tr>
-  <tr>
-    <td>See how many times an attendee has checked into an event</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>See the location of where users are checking in from</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Generate unique promotion QR codes that link to an events details</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Represent an organizer</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Optionally limit the number of attendees that can sign up for an event.</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Receive milestones about their organized events</td>
-    <td></td>
-  </tr>
+  
 </table> <br> <br>
 
 # Attendee Card

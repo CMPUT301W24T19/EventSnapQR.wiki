@@ -11,14 +11,14 @@ Major Achievements
 ## Individual Contributions and user stories
 
     nevin:
-        Focused on QR code functionality, adding the ability to reuse QR codes and introducing a time attribute onto events to enhance event organization and management.
+        - Focused on QR code functionality, adding the ability to reuse QR codes and introducing a time attribute onto events to enhance event organization and management.
     maurius:
-        Worked on implementing milestones for events, contributing to the development of a feature that allows organizers and attendees to track event progress effectively.
+        - Worked on implementing milestones for events, contributing to the development of a feature that allows organizers and attendees to track event progress effectively.
     ben:
         - Continuing to work on event check in process with QR scanner (US 01.01.01, US 02.01.01)
         - New UI look for organize event and event details (Text inputs) (US 02.02.03, US 01.07.01)
-        - New tab layout for the browse events page to enhance UI
+        - New tab layout for the browse events page to ensure the app has less menu diving (US 02.04.01)
      joseph:
-         Worked on QR page UI helped with navigation. (US 01.06.01, US 01.07.01, US 01.01.01)
+        - Worked on QR page UI helped with navigation. (US 01.06.01, US 01.07.01, US 01.01.01)
 
 This week's progress reflects our team's commitment to improving the functionality and user experience of our application. By focusing on QR code enhancements, event organization features, and user interface improvements, we have made significant strides towards creating a more user-friendly and efficient event management platform. 

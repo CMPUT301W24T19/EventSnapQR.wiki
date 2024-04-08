@@ -126,7 +126,7 @@
   </tr>
   <tr>
     <td>Receive notifications</td>
-    <td>Event Dashboard Card</td>
+    <td>MangeEventFragment</td>
   </tr>
   <tr>
     <td>Represents an attendee</td>

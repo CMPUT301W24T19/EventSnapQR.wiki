@@ -24,6 +24,7 @@
         - Input validation
         - Documentation for every class 
         - Code Cleanup
+        - Main page refactoring (Carousel) 
         - Added many loading screens
         - Refactored QR scanner to make it much more polished
         - Storyboard sequence diagram

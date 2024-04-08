@@ -83,6 +83,9 @@
     <td>Check in attendees by scanning their QR</td>
     <td>Event Detail Fragment</td>
   </tr>
+<tr>
+    <td>BrowseEventsActivity</td>
+  </tr>
 
 </table> <br> <br>
 <h1><b>EventDetailFragment Card</b></h>

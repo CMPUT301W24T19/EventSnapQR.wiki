@@ -43,4 +43,4 @@ This week, our team focused on enhancing the application's core functionalities,
         - Input validation in organize events
 
 # Looking Forward:
-As we move into the next sprint, we will continue to build upon the solid foundation we've established this week. Our focus will be on enhancing user engagement through improved event discovery and participation features, further optimizing our Firebase integration for performance and reliability, and continuing to refine our UI/UX to meet our users' needs.
+As we move into the next sprint, our focus will be on improving our UI and implementing a QR scanner

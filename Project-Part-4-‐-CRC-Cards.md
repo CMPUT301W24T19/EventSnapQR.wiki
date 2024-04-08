@@ -28,12 +28,11 @@
     <td></td>
   </tr>
   <tr>
-    <td>Have a list of QR codes associated with all events</td>
+    <td>Have a list of events the user promised to go to</td>
     <td></td>
   </tr>
   <tr>
-    <td>Have a list of events the user promised to go to</td>
-    <td></td>
+    <td>Add/remove their profile picture</td>
   </tr>
 </table> <br> <br>
 
@@ -94,6 +93,10 @@
     <td>Optionally limit the number of attendees that can sign up for an event.</td>
     <td></td>
   </tr>
+  <tr>
+    <td>Receive milestones about their organized events</td>
+    <td></td>
+  </tr>
 </table> <br> <br>
 
 # Attendee Card
@@ -114,10 +117,6 @@
     <td>Profile</td>
   </tr>
   <tr>
-    <td>Add/remove their profile picture</td>
-    <td>QR Code</td>
-  </tr>
-  <tr>
     <td>Update their profile information</td>
     <td>Geolocation Adapter</td>
   </tr>
@@ -131,7 +130,7 @@
   </tr>
   <tr>
     <td>Represents an attendee</td>
-    <td></td>
+    <td>QR Code</td>
   </tr>
   <tr>
     <td>Sign up to attend an event from the event details.</td>

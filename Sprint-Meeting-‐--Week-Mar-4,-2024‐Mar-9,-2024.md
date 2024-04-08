@@ -45,6 +45,8 @@ Major Accomplishments
          - Also contributed to database enhancements and fixed several bugs. This includes subcollections for users and events. 
          - Added QR scanner and began check in process user stories (US 02.01.01, US 01.07.01, US 01.01.01) 
          - Many UI improvements (consistency)
+         - UI Mockups
+         - Storyboard sequence diagram 
          - documentation for all classes
 
     joseph8071: 

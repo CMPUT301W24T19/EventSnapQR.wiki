@@ -20,7 +20,7 @@ This week, our team focused on enhancing the application's core functionalities,
 ## Individual Contributions and user stories:
 
     Mjcs99:
-        - Led the implementation of the sign-up feature, unique user IDs, and login functionality, organizing events, user inteferfaces, saving QR-codes, and database implementation, admin mode.
+        - Led the implementation of the sign-up feature, unique user IDs, and login functionality, organizing events, user inteferfaces, saving QR-codes, database implementation, and admin mode.
         - Added camera functionality and navigation improvements for organizing events.
         - Worked on creating and refining event-related functionalities, including QR code updates and event organization.
 

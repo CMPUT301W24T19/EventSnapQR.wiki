@@ -1,4 +1,4 @@
-<h1><b>User Card</b></h>
+ <h1><b>User Card</b></h>
 <table>
   <tr>
     <td colspan="2"><b>User</b></td>
@@ -27,6 +27,7 @@
     <td>Represent a user</td>
     <td></td>
   </tr>
+  </table><br>
  <h1><b>AdminModeMainPage Card</b></h>
 <table>
   <tr>

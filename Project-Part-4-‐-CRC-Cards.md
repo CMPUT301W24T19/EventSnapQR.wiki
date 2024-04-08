@@ -196,7 +196,7 @@
   </tr>
   <tr>
     <td>Store its own location</td>
-    <td>Event Dashboard Card</td>
+    <td>Manage Event Card</td>
   </tr>
   <tr>
     <td>Distribute announcements to attendees</td>

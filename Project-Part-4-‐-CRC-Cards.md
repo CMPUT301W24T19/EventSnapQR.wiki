@@ -175,13 +175,7 @@
     <td>Represent a user</td>
     <td></td>
   </tr>
-  <tr>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
-  </tr>
+
 </table> <br>
 # BrowseEventsActivity Card
 <table>
@@ -212,13 +206,7 @@
     <td></td>
     <td>ListAttendingEventsFragment</td>
   </tr>
-  <tr>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
-  </tr>
+
 </table> <br>
 # Attendee Card
 <table>

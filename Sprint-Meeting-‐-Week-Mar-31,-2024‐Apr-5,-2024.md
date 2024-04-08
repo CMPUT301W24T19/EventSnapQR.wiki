@@ -30,4 +30,6 @@ This week our team added finishing touches to the project to ensure everything i
     joseph8071:
         Enhanced the location functionality by adding location input with a map pop-up for organized events, contributing to a more interactive and user-friendly event organization process. (US 03.02.01, US 01.09.01, US 01.09.01)
     tareqansari:
-        Contributed to the application's functionality by ensuring the attendee map works correctly, improving the user's navigational experience during events.
+        Completed user story (US 01.08.01).
+        Implemented notification enable/disable settings.
+        Implemented location enable/disable settings.

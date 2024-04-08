@@ -19,10 +19,6 @@
     <td>Represent a user</td>
     <td>Geolocation Adapter</td>
   </tr>
-  <tr>
-    <td></td>
-    <td></td>
-  </tr>
 
   </table><br>
  <h1><b>AdminModeMainPage Card</b></h>

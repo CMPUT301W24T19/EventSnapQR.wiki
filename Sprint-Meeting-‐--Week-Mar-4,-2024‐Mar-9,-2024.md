@@ -69,4 +69,4 @@ This week, we worked on various issues ranging from front end user interface gli
  
 
 # Looking Forward
-This week's sprint has seen our team make substantial progress, completing roughly half of the user stories at this point. Our focus going forward is discovering how to implement both location and notification user stories (US 03.02.01, US 01.03.01, US 02.03.01)
+Our focus going forward is discovering how to implement both location and notification user stories (US 03.02.01, US 01.03.01, US 02.03.01)

@@ -41,3 +41,7 @@
         Completed user story (US 01.08.01).
         Implemented notification enable/disable settings.
         Implemented location enable/disable settings.
+    Mjcss99:
+        - Closed various issues regarding button bugs
+        - Map fragment location positioning
+        - Started implementing tests

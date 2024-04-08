@@ -20,10 +20,15 @@ This week, our team focused on working on the application's user authentication,
 ## Individual Contributions and user stories:
 
     Mjcs99/Mkrit419:
-        - Led the implementation of the sign-up feature, unique user IDs, and login functionality, organizing events, user inteferfaces, saving QR-codes, database implementation, and admin mode.
-        - Added camera functionality and navigation improvements for organizing events.
-        - Worked on creating and refining event-related functionalities, including QR code updates and event organization.
-
+        - Added Homepage
+        - Started implementing organize events
+        - Added Homepage
+        - Implemented navigation
+        - Started Implementing QR code
+        - Added permissions
+        - Started QR saving
+        - Started Camera functionality
+        - Sign up to event feature
     n3vin2:
         - Fixed some fragment issues such as duplicate items on front end XML
         - Refactored id's to make names more consistent

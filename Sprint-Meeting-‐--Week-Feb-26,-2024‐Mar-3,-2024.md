@@ -43,4 +43,4 @@ This week, our team focused on enhancing the application's core functionalities,
         - Input validation in organize events
 
 # Looking Forward:
-As we move into the next sprint, our focus will be on improving our UI and implementing a QR scanner
+As we move into the next sprint, our focus will be on improving our UI and implementing a QR scanner for attendee check-ins.

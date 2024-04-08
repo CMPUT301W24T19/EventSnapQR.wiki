@@ -46,6 +46,7 @@ This week, our team focused on enhancing the application's core functionalities,
          - Worked on getting the image saved to the emulator directly, got it to work for my device but eventually ran into permissions issues
          so scrapped it. (US 01.06.01 )
          - Started looking at ways to share the QR code via email.(US 01.06.01).
+         - Started working on the UML diagram.
 
 # Looking Forward:
 As we move into the next sprint, our focus will be on improving our UI and implementing a QR scanner for attendee check-ins.

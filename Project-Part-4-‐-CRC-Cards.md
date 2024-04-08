@@ -20,13 +20,10 @@
     <td>Administrator</td>
   </tr>
   <tr>
-    <td></td>
+    <td>Represent a user</td>
     <td>Geolocation Adapter</td>
   </tr>
-  <tr>
-    <td>Represent a user</td>
-    <td></td>
-  </tr>
+
   </table><br>
  <h1><b>AdminModeMainPage Card</b></h>
 <table>

@@ -32,9 +32,9 @@
     <td></td>
   </tr>
   <tr>
-    <td>Add/remove their profile picture</td>
+    <td></td>
   </tr>
-</table> <br> <br>
+</table> <br>
 # ScanQRActivity Card
 <table>
   <tr>
@@ -148,7 +148,43 @@
   </tr>
   
 </table> <br> <br>
-
+# UserInfoActivity Card
+<table>
+  <tr>
+    <td colspan="2"><b>UserInfoActivity</b></td>
+  </tr>
+  <tr>
+    <td><b>Responsibilities</b></td>
+    <td><b>Collaborators</b></td>
+  </tr>
+  <tr>
+    <td>Shows information about a user</td>
+    <td>User</td>
+  </tr>
+  <tr>
+    <td>Have a profile</td>
+    <td>MainActivityFragment</td>
+  </tr>
+  <tr>
+    <td>Allows user to edit profile details</td>
+    <td>FirebaseController</td>
+  </tr>
+  <tr>
+    <td>Allow user to update profile picture</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Represent a user</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table> <br>
 # Attendee Card
 <table>
   <tr>

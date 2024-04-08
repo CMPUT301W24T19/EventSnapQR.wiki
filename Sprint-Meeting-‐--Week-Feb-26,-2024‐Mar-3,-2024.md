@@ -19,7 +19,7 @@ This week, our team focused on working on the application's user authentication,
 
 ## Individual Contributions and user stories:
 
-    Mjcs99:
+    Mjcs99/Mkrit419:
         - Led the implementation of the sign-up feature, unique user IDs, and login functionality, organizing events, user inteferfaces, saving QR-codes, database implementation, and admin mode.
         - Added camera functionality and navigation improvements for organizing events.
         - Worked on creating and refining event-related functionalities, including QR code updates and event organization.

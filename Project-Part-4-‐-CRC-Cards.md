@@ -16,12 +16,12 @@
     <td>Organizer</td>
   </tr>
   <tr>
-    <td></td>
-    <td>Administrator</td>
-  </tr>
-  <tr>
     <td>Represent a user</td>
     <td>Geolocation Adapter</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
   </tr>
 
   </table><br>

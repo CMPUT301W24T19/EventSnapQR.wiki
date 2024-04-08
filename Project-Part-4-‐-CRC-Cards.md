@@ -185,6 +185,43 @@
     <td></td>
   </tr>
 </table> <br>
+# BrowseEventsActivity Card
+<table>
+  <tr>
+    <td colspan="2"><b>BrowseEventsActivity</b></td>
+  </tr>
+  <tr>
+    <td><b>Responsibilities</b></td>
+    <td><b>Collaborators</b></td>
+  </tr>
+  <tr>
+    <td>Allows user to browse events</td>
+    <td>ListAllEventsFragment</td>
+  </tr>
+  <tr>
+    <td>Shows list of events attending</td>
+    <td>EventDetailFragment</td>
+  </tr>
+  <tr>
+    <td>Shows list of events organized</td>
+    <td>FirebaseController</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>ListOrganizedEventsFragment</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>ListAttendingEventsFragment</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table> <br>
 # Attendee Card
 <table>
   <tr>

@@ -45,4 +45,5 @@
     Mjcss99:
         - Closed various issues regarding button bugs
         - Map fragment location positioning
-        - Started implementing tests
+        - Implemented tests
+        - Notification polishing

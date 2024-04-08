@@ -30,5 +30,7 @@ This week, our team focused on enhancing the event management and organization f
      joseph:
         - Worked on QR page UI helped with navigation. (US 01.06.01, US 01.07.01, US 01.01.01, US 01.09.01)
         - Bug fixes 
+     tareqansari:
+        - Worked on adding dependencies to the gradle and manifest dependencies for location access. (US 01.08.01) 
 
 Next week we plan on making more on progress with location on attendee check-ins and finalizing notification functionality, and polishing completed user stories. (US 03.02.01, US 01.03.01, US 02.03.01)

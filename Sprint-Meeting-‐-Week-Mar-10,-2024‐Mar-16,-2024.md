@@ -25,9 +25,10 @@ This week, our team focused on enhancing the event management and organization f
         - Continuing to work on event check in process with QR scanner (US 01.01.01, US 02.01.01)
         - New UI look for organize event and event details (Text inputs) (US 02.02.03, US 01.07.01)
         - New tab layout for the browse events page to ensure the app has less menu diving (US 02.04.01)
-        - YourEventFragment refactored to ManageEventActivity. (US 01.09.01, US 01.05.01, US 01.02.01)
+        - YourEventFragment refactored to ManageEventActivity. Real-time attendance and attendee lists (US 01.09.01, US 01.05.01, US 01.02.01)
         - Adding date and time to events
      joseph:
         - Worked on QR page UI helped with navigation. (US 01.06.01, US 01.07.01, US 01.01.01, US 01.09.01)
+        - Bug fixes 
 
 Next week we plan on making more on progress with location on attendee check-ins and finalizing notification functionality, and polishing completed user stories. (US 03.02.01, US 01.03.01, US 02.03.01)

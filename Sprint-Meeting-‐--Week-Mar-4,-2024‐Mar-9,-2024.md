@@ -32,7 +32,18 @@ This week, we worked on various issues ranging from front end user interface gli
 ## Individual Contributions and user stories
 
     Mjcs99: 
-         - Led the development of Firebase controller enhancements, admin mode implementation, and QR code functionality. 
+         - US 02.01.01
+         - Worked on admin mode and authentication
+         - QR code check-ins via event filters US 02.01.01
+         - Worked on US 4.01.01 and 4.04.01
+         - Worked on Admin Browse Profiles
+         - Firebase Controller implementations, unique event checks
+         - Worked on Admin Event Search
+         - implemented most Tests
+         - implemented US 4.01.01 and 4.04.01
+         - UI changes
+
+ code functionality. 
          - unique event checks and fixing various bugs.
 
     bstahl9: 

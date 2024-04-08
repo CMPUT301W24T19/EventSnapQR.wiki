@@ -247,10 +247,10 @@
   </tr>
 </table> <br> <br>
 
-# Event Dashboard Card
+# Manage Events Card
 <table>
   <tr>
-    <td colspan="2"><b>Event Dashboard</b></td>
+    <td colspan="2"><b>Manage Events</b></td>
   </tr>
   <tr>
     <td><b>Responsibilities</b></td>

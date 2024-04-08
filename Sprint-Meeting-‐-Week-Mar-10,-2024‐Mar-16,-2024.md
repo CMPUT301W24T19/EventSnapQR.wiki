@@ -20,8 +20,10 @@ This week, our team focused on enhancing the event management and organization f
         - Focused on QR code functionality, removed it shortly afterward
         - Added date and time datatypes onto firestore
         - Fixed navigation issues
-    maurius:
-        - Worked on implementing milestones for events, contributing to the development of a feature that allows organizers and attendees to track event progress effectively.
+    Mjcs99:
+        - Implemented Event Milestones US 01.05.01
+        - UI adjustments
+
     bstahl9:
         - Continuing to work on event check in process with QR scanner (US 01.01.01, US 02.01.01)
         - New UI look for organize event and event details (Text inputs) (US 02.02.03, US 01.07.01)

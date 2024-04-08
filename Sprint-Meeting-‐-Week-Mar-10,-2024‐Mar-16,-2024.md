@@ -3,22 +3,23 @@
 This week, our team focused on enhancing the event management and organization features within our application. We introduced significant improvements to the QR code functionality, event organization, and user experience. Below is a summary of the key achievements along with individual contributions from the team members.
 
 # Achievements
-
-    QR Code Functionality: 
-         - The ability to reuse QR codes has been implemented
     Event Organization: 
-         - Milestones for events are now being implemented to provide organizers and attendees with clear markers of event progress. Additionally, the inclusion of date and time attributes in events facilitates better event scheduling and organization.
+         - Milestones for events are now being implemented to provide organizers and attendees.
+         - Also added date and time attributes in events
     User Interface Improvements: 
-         - The sign-up page has been updated to reflect the same input fields as those in the organize event page, for consistency. 
+         - The sign-up page now has input validation
     Event Management Enhancements: 
-         - The ManageEventFragment (previously known as YourEventFragment) is now fully populated with relevant event details, improving the management experience for event organizers.
+         - The ManageEventFragment (previously known as YourEventFragment) is now fully populated with relevant event details
     Notifications:
-         - Announcements and notifications will be be a combined feature. An organizer can add an announcement to the event and has the option to send of notifications with them.
+         - Announcements and notifications will be be a combined feature
+         - An organizer can add an announcement to the event and has the option to send of notifications with them.
 
 # Individual Contributions and User Stories
 
-    nevin:
-        - Focused on QR code functionality, adding the ability to reuse QR codes and introducing a time attribute onto events to enhance event organization and management.
+    n3vin2:
+        - Focused on QR code functionality, removed it shortly afterward
+        - Added date and time datatypes onto firestore
+        - Fixed navigation issues
     maurius:
         - Worked on implementing milestones for events, contributing to the development of a feature that allows organizers and attendees to track event progress effectively.
     bstahl9:

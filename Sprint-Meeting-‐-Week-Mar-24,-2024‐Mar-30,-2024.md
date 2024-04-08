@@ -25,6 +25,6 @@ This week, our team focused on enhancing both the front-end and back-end aspects
     joseph:
         Contributed to the project by fixing UI bugs, enhancing the loading state when fetching events, and integrating latitude and longitude into the event class for better geolocation functionality. (US 03.02.01)
     tareq:
-        Focused on the development and integration of map features, including the addition of manifest and Gradle dependencies for map functionality, which is crucial for the event organization feature.
+        able to store co-ordinates of attendees as they check in to an event. (US 01.08.01)
 
 As we close up the project we aim on finishing up all user stories before then end of the next week, then focus on testing and documentation with the remaining time.

@@ -1,21 +1,21 @@
 # Week Feb 26, 2024-Mar 2, 2024
-This week, our team focused on enhancing the application's core functionalities, including user authentication, event management, and improving the overall user interface and experience. 
+This week, our team focused on working on the application's user authentication, event management, and user interface.
 
 # Achievements:
     User Authentication and Profile Management:
-        - Implemented a sign-up feature with unique user IDs and login functionality, ensuring secure and efficient user authentication.
-        - Added basic Firebase storage functionality for user profiles and event attributes, including camera functionality for profile pictures.
-        - Created a Profile Adapter and Admin Browse Profiles functionality, enhancing admin capabilities to manage user profiles effectively.
+        - Implemented a sign-up feature with unique user IDs and login
+        - Added basic Firebase storage functionality for user and event attributes
+        - Created a Profile Adapter and Admin Browse Profiles functionality
 
-    Event Management Enhancements:
-        - Developed an Event poster adapter and admin browser images functionality, allowing for a more dynamic and visually appealing way to display events.
-        - Enabled uploading attributes of events onto Firestore, laying the groundwork for a comprehensive event management system.
-        Introduced navigation improvements, making it easier for users to organize events and navigate through the app seamlessly.
+    Event Management Features:
+        - Added picture functionalities such as Event poster adapter and browse images
+        - Enabled uploading attributes of events onto Firestore, so now one can retrieve the exact data from firebase
+        - Added and improved navigation components to make the code look cleaner
 
     UI/UX Improvements and Bug Fixes:
-        - Refined the application's navigation and fragment management, including updating fragment names for consistency and fixing duplicate fragment issues.
-        - Removed redundant code and interfaces, streamlining the codebase for better maintainability and performance.
-        - Addressed dependencies and Firebase controller issues, ensuring a smoother user experience and reliable data management.
+        - Fixed code consistency
+        - Added dependencies that app requires
+        - Fixed general bugs and issues
 
 ## Individual Contributions and user stories:
 
@@ -24,10 +24,12 @@ This week, our team focused on enhancing the application's core functionalities,
         - Added camera functionality and navigation improvements for organizing events.
         - Worked on creating and refining event-related functionalities, including QR code updates and event organization.
 
-    N3vin2:
-        - Focused on Firebase storage functionality, including restructuring the Firebase controller and transferring functionalities onto it.
-        - Implemented Event poster adapter and contributed to event attribute uploading.
-        - Addressed navigation and fragment management, including fixing duplicate fragments and adding new fragments.
+    n3vin2:
+        - Fixed some fragment issues such as duplicate items on front end XML
+        - Refactored id's to make names more consistent
+        - Added navigation components
+        - Worked on FirebaseFirestore and uploading users and events onto there
+        - Added firebase controller functionality
 
     Joseph8071:
         - Developed the Profile Adapter and Admin Browse Profiles functionality. (US 04.05.01)

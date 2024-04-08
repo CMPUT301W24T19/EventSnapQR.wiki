@@ -1,11 +1,14 @@
 # Week Mar 17, 2024‐Mar 23, 2024 Sprint Meeting
 
-This week's sprint meeting highlights the significant progress made across various aspects of our project. Our team has focused on enhancing the user experience through UI improvements, feature additions, and bug fixes. Below are the key accomplishments and contributions from individual team members.
 # Accomplishments
 
-    User Story 3.02.01 Implementation: Work is underway to implement the disable tracking feature.
-    UI Enhancements and Tweaks: A series of UI adjustments have been made to improve the overall user interface, making the application more intuitive and visually appealing. These adjustments include organizing event UIs, adding a main page carousel, and general UI improvements.
-    Event Management Enhancements: Significant improvements have been made to event management functionalities. This includes adding more milestones for events, changing the manage event GUI, and enabling the reuse of QR codes for event access.
+    UI Improvements
+        - Made UI look nicer
+        - Some UI changes consist of the organizing event UIs, the addition of a main page carousel
+
+    User story accomplishments
+        - Made manage event page look nicer
+        - Reusing QR code feature
 
 ## Individual Contributions and user stories
 
@@ -18,11 +21,11 @@ This week's sprint meeting highlights the significant progress made across vario
         - Sign-up page entirely removed (US 02.06.01)
         - Admin browse pictures fix. Was not display user images, only event posters (US 04.06.01, US 04.03.01)
         - QR input validation (US 02.01.01)
-    nevin:
-        Enhanced the functionality of events by implementing the feature to reuse QR codes, making event access more flexible and user-friendly.
+    n3vin2:
+        - Implemented reuse QR code feature
     joseph:
         Contributed to map and researched its functionality and how to implement for that week. (US 01.08.01)
     tareqansari:
         - worked on implementing my location on the map and it worked. Able to get my co-ordinates.(US 01.08.01)
  
-Our focus for the next week is continuing UI and stability improvements, as well as location user stories.
+Our focus for the next week is continuing working on the UI, as well as location user stories to implement the disable tracking feature.

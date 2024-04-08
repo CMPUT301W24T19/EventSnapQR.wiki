@@ -30,8 +30,13 @@
         - Adding a loading screen
         - Attempted to add a feature for events automatically deleting themselves, did not work
         - Fixed browse event deletion issues
-    maurius:
-        Played a key role in UI adjustments, notification system improvements, and fixing various UI-related bugs. Contributions also included enhancing the organization of events and polishing the user info activity.
+    Mjcs99:
+        - Implemented Permissions
+        - Closed various issues regarding bugs that needed fixing
+        - Main Page UI, other UI fixes
+        - Implemented announcements and notifications US 02.03.01, notification navigation
+        - Implemented notifications switch
+
     joseph:
         Contributed to the project by fixing UI bugs, enhancing the loading state when fetching events, and integrating latitude and longitude into the event class for better geolocation functionality. (US 03.02.01)
     tareq:

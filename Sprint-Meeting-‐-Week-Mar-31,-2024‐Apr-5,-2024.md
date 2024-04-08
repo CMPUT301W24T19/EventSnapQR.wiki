@@ -1,14 +1,20 @@
 # Week Mar 31, 2024‐Apr 5, 2024 Sprint Meeting
 
-This week our team added finishing touches to the project to ensure everything is polished for submission
-
 # Achievements
 
-    UI Enhancements: The team implemented a comprehensive UI colour overhaul, added new UI elements, and improved the loading screens for a more polished user experience. Input validation tweaks were also introduced to ensure data integrity and user input accuracy.
-    Event Management Improvements: Enhancements include better sorting of events by name in the admin browse section, fixing crashes related to events with images, and refining the QR code functionality from a dialog fragment to an activity. An EventAdapter was created for browsing events, providing more context per list item and a smoother browsing experience.
-    Location and Address Integration: Significant progress was made in integrating location functionality, including adding addresses to Firebase, implementing a map pop-up for organized events, and fixing map fragment zoom issues.
-    QR Code and Testing Enhancements: The team refined QR code validation, ensuring codes start with a specific prefix for verification and implementing user stories related to QR scanning and test completions for a more robust system.
-    Performance and Functionality Fixes: Small fixes were applied to QR check-in validation, and performance improvements were made by removing unnecessary loading screens and fixing issues with the attendee map functionality.
+    UI Changes:
+        - Added new UI elements, the loading screens, and input validation.
+    Event Management Improvements:
+        - Included better sorting of events and users, fixing crashes related to events with images, and refactored the QR code functionality from a dialog fragment to an activity.
+        - Created EventAdapter for browsing events
+    Location and Address Integration:
+        - Added address attribute to Firebase
+        - Implementing a map pop-up for organized events, and fixing map fragment zoom issues.
+    QR Code and Testing Changes:
+        - Refactored QR code validation, QR code now starts with a specific prefix for verification
+        - Implemented user stories related to QR scanning and test completions.
+    Performance Fixes:
+        - Removed unnecessarily long loading screens and fixed issues with the attendee map functionality.
 
 # Individual Contributions and user stories
 

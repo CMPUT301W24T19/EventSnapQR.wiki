@@ -3,16 +3,16 @@
 # Achievements
 
     UI Changes:
-        - Added new UI elements, the loading screens, and input validation.
+        - Added new views, the loading screens, and input validation.
     Event Management Improvements:
-        - Included better sorting of events and users, fixing crashes related to events with images, and refactored the QR code functionality from a dialog fragment to an activity.
+        - Added better sorting of events and users, fixing crashes related to events with images, and refactored the QR code functionality from a dialog fragment to an activity.
         - Created EventAdapter for browsing events
-    Location and Address Integration:
+    Location and Address Changes:
         - Added address attribute to Firebase
         - Implementing a map pop-up for organized events, and fixing map fragment zoom issues.
     QR Code and Testing Changes:
         - Refactored QR code validation, QR code now starts with a specific prefix for verification
-        - Implemented user stories related to QR scanning and test completions.
+        - Implemented user stories related to QR scanning and worked on tests
     Performance Fixes:
         - Removed unnecessarily long loading screens and fixed issues with the attendee map functionality.
 

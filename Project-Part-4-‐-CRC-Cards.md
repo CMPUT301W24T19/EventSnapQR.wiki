@@ -84,6 +84,7 @@
     <td>Event Detail Fragment</td>
   </tr>
 <tr>
+    <td></td>
     <td>BrowseEventsActivity</td>
   </tr>
 

@@ -1,5 +1,4 @@
 # Week Mar 4, 2024-Mar 9, 2024:
-Weekly Sprint Meeting Highlights
 
 This week, our team has made significant progress across various aspects of our project. Below is a summary of the accomplishments we've achieved during this sprint.
 # Accomplishments

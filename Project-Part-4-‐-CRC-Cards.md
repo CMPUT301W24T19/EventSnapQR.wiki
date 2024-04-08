@@ -16,11 +16,11 @@
     <td>Organizer</td>
   </tr>
   <tr>
-    <td>Generate a profile picture if need be</td>
+    <td></td>
     <td>Administrator</td>
   </tr>
   <tr>
-    <td>Enable disable geolocation tracking</td>
+    <td></td>
     <td>Geolocation Adapter</td>
   </tr>
   <tr>
@@ -28,14 +28,87 @@
     <td></td>
   </tr>
   <tr>
-    <td>Have a list of events the user promised to go to</td>
+    <td></td>
     <td></td>
   </tr>
   <tr>
     <td>Add/remove their profile picture</td>
   </tr>
 </table> <br> <br>
-
+# ScanQRActivity Card
+<table>
+  <tr>
+    <td colspan="2"><b>ScanQRActivity</b></td>
+  </tr>
+  <tr>
+    <td><b>Responsibilities</b></td>
+    <td><b>Collaborators</b></td>
+  </tr>
+  <tr>
+    <td>Scan QR Codes</td>
+    <td>Attendee</td>
+  </tr>
+  <tr>
+    <td>Check in attendees by scanning their QR</td>
+    <td>Event Detail Fragment</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table> <br> <br>
+# EventDetailFragment Card
+<table>
+  <tr>
+    <td colspan="2"><b>EventDetailFragment</b></td>
+  </tr>
+  <tr>
+    <td><b>Responsibilities</b></td>
+    <td><b>Collaborators</b></td>
+  </tr>
+  <tr>
+    <td>Show the details of an event</td>
+    <td>User</td>
+  </tr>
+  <tr>
+    <td>Allow users to sign up via sign-up button</td>
+    <td>Browse Events Activity</td>
+  </tr>
+  <tr>
+    <td>Display event poster to attendees to provide visual information</td>
+    <td>MainActivity</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>AdminBrowseEvents</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>FirebaseController</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table> <br> <br>
 # OrganizeAnEventFragment Card
 <table>
   <tr>

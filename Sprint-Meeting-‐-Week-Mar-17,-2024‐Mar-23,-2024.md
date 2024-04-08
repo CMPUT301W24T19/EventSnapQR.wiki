@@ -22,5 +22,7 @@ This week's sprint meeting highlights the significant progress made across vario
         Enhanced the functionality of events by implementing the feature to reuse QR codes, making event access more flexible and user-friendly.
     joseph:
         Contributed to map and researched its functionality and how to implement for that week. (US 01.08.01)
+    tareqansari:
+        - worked on implementing my location on the map and it worked. Able to get my co-ordinates.(US 01.08.01)
  
 Our focus for the next week is continuing UI and stability improvements, as well as location user stories.

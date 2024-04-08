@@ -35,6 +35,43 @@
     <td></td>
   </tr>
 </table> <br>
+# MainActivity Card
+<table>
+  <tr>
+    <td colspan="2"><b>MainActivity</b></td>
+  </tr>
+  <tr>
+    <td><b>Responsibilities</b></td>
+    <td><b>Collaborators</b></td>
+  </tr>
+  <tr>
+    <td>Hosts App</td>
+    <td>FirebaseController</td>
+  </tr>
+  <tr>
+    <td>Initiates user authentication</td>
+    <td>MainPageFragment</td>
+  </tr>
+  <tr>
+    <td>Hosts NavHostFragment</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table> <br>
 # ScanQRActivity Card
 <table>
   <tr>

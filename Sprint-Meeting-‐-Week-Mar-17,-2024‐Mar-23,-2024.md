@@ -13,10 +13,10 @@
 ## Individual Contributions and user stories
 
     maurius:
-        Led the UI enhancements by organizing event UIs, adding a main page carousel, and making various UI tweaks.
-        Contributed to the implementation of User Story 3.02.01, focusing on disabling tracking.
-        Worked on event management enhancements, including the addition of more milestones for events and modifications to the manage event GUI.
-
+        - Implemented more milestones
+        - Added carousel to main page
+        - worked on US 03.02.01 
+        - UI adjustments
     ben:
         - Sign-up page entirely removed (US 02.06.01)
         - Admin browse pictures fix. Was not display user images, only event posters (US 04.06.01, US 04.03.01)

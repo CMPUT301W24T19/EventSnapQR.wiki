@@ -144,10 +144,7 @@
     <td></td>
     <td>Geolocation Adapter</td>
   </tr>
-  <tr>
-    <td>Send notifications to attendees</td>
-    <td></td>
-  </tr>
+
 
   
 </table> <br> <br>

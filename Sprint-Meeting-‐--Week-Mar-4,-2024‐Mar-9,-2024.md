@@ -1,37 +1,33 @@
 # Week Mar 4, 2024-Mar 9, 2024:
-
-This week, our team has made significant progress across various aspects of our project. Below is a summary of the accomplishments we've achieved during this sprint.
-
+This week, we worked on various issues ranging from front end user interface glitches all the way to back end database adding and deletion issues
 # Accomplishments
     Enhanced Event Management and Browsing
         - Implemented unique event checks to avoid duplicates.
-        - Improved the admin mode, allowing for better management and browsing of events.
+        - Implemented the admin mode as well as the features for browsing pictures, events, and users.
         - Organized events now attempt to add to the database, including QR code generation and handling.
-        - Admin browse events feature now leads directly to event details, enhancing the admin's ability to manage events efficiently.
+        - Admin browse events feature now leads directly to event details.
 
     User Interface and Experience Improvements
-        - Refined the sign-up page by replacing pre-filled fields with hints, improving user on-boarding.
-        - Fixed various UI elements, including flickering issues and loading states, to enhance the overall user experience.
-        - Implemented a more consistent UI across different parts of the application.
+        - Made user sign up page look nicer.
+        - Fixed various UI elements, including flickering issues and loading states.
 
     Firebase and Database Enhancements
-        - Developed a Firebase controller for better data management and implemented methods for adding subcollections.
-        - Fixed several Firebase controller errors and edited variables for improved data handling.
+        - Implemented methods and fixed bugs in firebase controller to deal with subcollections
         - Added functionality for users to upload profile pictures, including default initials for profiles without a picture.
 
     QR Code Functionality
         - Worked on QR code functionality, including generation, saving to the device, and implementing a QR scanner.
-        - Enhanced event check-in process with QR codes, ensuring a smoother experience for event attendees.
+        - Implemented event check-in process with QR codes.
 
     User Profile and Authentication
-        - Linked user information to the user information page, allowing for a more personalized experience.
+        - Linked certain fragments and activities together
         - Implemented features for editing user profiles and deleting user accounts, including cascading deletions for organized events by the user.
-        - Added a valid email checker during sign-up to ensure data integrity.
+        - Added input validation for user customization
 
     Testing and Documentation
-        - Added tests for various functionalities, including event models and user stories, to ensure reliability.
-        - Implemented organize event tests and fixed bugs in existing tests to maintain code quality.
-        - Enhanced documentation and cleaned up unused code, improving maintainability.
+        - Added unit tests for various functionalities for event and user models.
+        - Implemented instrumented tests for organize event tests
+        - Add documentation for code
 
 ## Individual Contributions and user stories
 
@@ -56,8 +52,14 @@ This week, our team has made significant progress across various aspects of our 
          - Implemented user profile deletion and cascading deletions for organized events. (US 04.02.01)
 
     n3vin2: 
-         - Enhanced user profile functionality with profile picture uploads and default initials. 
-         - Contributed to event management features and fixed various bugs.
+         - Added instrumented tests for admin
+         - Worked on pictures, including Firebase Storage upload and delete pictures
+         - Worked on user profile activity
+         - Worked on event ID generation
+         - Worked on organizing an event and features such as the limit of number of attendees
+         - Worked on admin browsing photos, users, and events functionality
+         - Fixed front end bugs such as buttons flickering
+         - Added date and time features
 
     tareqansari: 
          - Helped with creating the QR code, changed the layout of the existing QR code. 

@@ -50,21 +50,6 @@
     <td>Hosts NavHostFragment</td>
     <td></td>
   </tr>
-  <tr>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
-  </tr>
 </table> <br>
 # ScanQRActivity Card
 <table>
@@ -83,25 +68,7 @@
     <td>Check in attendees by scanning their QR</td>
     <td>Event Detail Fragment</td>
   </tr>
-  <tr>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
-  </tr>
+
 </table> <br> <br>
 # EventDetailFragment Card
 <table>

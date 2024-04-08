@@ -60,8 +60,11 @@ This week, our team has made significant progress across various aspects of our 
          - Contributed to event management features and fixed various bugs.
 
     tareqansari: 
-         - Focused on QR code functionality, including generation, saving, and scanning. 
-         - Implemented default initials for user profiles without a picture.
+         - Helped with creating the QR code, changed the layout of the existing QR code. 
+         - Implemented default initials for user profiles without a picture. (US 02.05.01)
+         - Completed the implementation of sharing a QR code. (US 01.06.01)
+         - Completed the UML diagram. 
+ 
 
 # Looking Forward
 This week's sprint has seen our team make substantial progress, completing roughly half of the user stories at this point. Our focus going forward is discovering how to implement both location and notification user stories (US 03.02.01, US 01.03.01, US 02.03.01)

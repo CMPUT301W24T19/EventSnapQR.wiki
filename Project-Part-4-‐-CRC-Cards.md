@@ -1,4 +1,4 @@
-# User Card
+<b>User Card</b>
 <table>
   <tr>
     <td colspan="2"><b>User</b></td>
@@ -347,20 +347,25 @@
   </tr>
   <tr>
     <td>Update self in real time</td>
-    <td>Attendee</td>
+    <td>ManageEventActivity</td>
   </tr>
   <tr>
     <td>Show organizer current attendance</td>
-    <td>Organizer</td>
+    <td>FirebaseController</td>
   </tr>
   <tr>
     <td>Receive information about real time attendance</td>
-    <td>Administrator</td>
+    <td></td>
   </tr>
   <tr>
     <td>Represent a dashboard</td>
-    <td>Event</td>
+    <td></td>
   </tr> 
+  <tr>
+    <td>Send notifications/Announcements to attendees</td>
+    <td></td>
+  </tr>
+  
 <table><br> <br>
 
 # Geolocation Adapter Card
@@ -380,49 +385,11 @@
     <td>Represent a map</td>
     <td>Attendee</td>
   </tr>
+  
 </table> <br><br>
 
-# Notification Card
-<table>
-  <tr>
-    <td colspan="2"><b>Notification</b></td>
-  </tr>
-  <tr>
-    <td><b>Responsibilities</b></td>
-    <td><b>Collaborators</b></td>
-  </tr>
-  <tr>
-    <td>Receive message to be sent by organizer</td>
-    <td>Organizer</td>
-  </tr>
-  <tr>
-    <td>Alert attendees of a given message</td>
-    <td>Attendee</td>
-  </tr>
-</table> <br> <br>
 
-# Camera Card
-<table>
-  <tr>
-    <td colspan="2"><b>Camera</b></td>
-  </tr>
-  <tr>
-    <td><b>Responsibilities</b></td>
-    <td><b>Collaborators</b></td>
-  </tr>
-  <tr>
-    <td>Scan QR code</td>
-    <td>QR Code</td>
-  </tr>
-  <tr>
-    <td>Be used by attendees</td>
-    <td>Attendee</td>
-  </tr>
-  <tr>
-    <td>Update event attendance</td>
-    <td>Event</td>
-  </tr>
-</table> <br> <br>
+
 
 # Event Array Adapter Card
 <table>
@@ -451,36 +418,6 @@
   </tr>
 </table> <br> <br>
 
-# Firebase Card
-<table>
-  <tr>
-    <td colspan="2"><b>Firebase</b></td>
-  </tr>
-  <tr>
-    <td><b>Responsibilities</b></td>
-    <td><b>Collaborators</b></td>
-  </tr>
-  <tr>
-    <td>Store events, attendees, organizers, qr codes, photos, user check-in status</td>
-    <td>Event</td>
-  </tr>
-  <tr>
-    <td>Whitelist users to deduce privileges</td>
-    <td>Attendee</td>
-  </tr>
-  <tr>
-    <td>Update event array adapter</td>
-    <td>Organizers</td>
-  </tr>
-  <tr>
-    <td>Link UID to event upon check-in</td>
-    <td>Administrator</td>
-  </tr>
-  <tr>
-    <td>Get the current user on the app</td>
-    <td>QR Code</td>
-  </tr>
-</table>
 
 # Loading State Adapter Card
 <table>

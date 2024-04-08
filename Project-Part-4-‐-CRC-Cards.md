@@ -29,7 +29,7 @@
   </tr>
 
 </table> <br>
-# MainActivity Card
+<h1><b>MainActivity Card</b></h>
 <table>
   <tr>
     <td colspan="2"><b>MainActivity</b></td>

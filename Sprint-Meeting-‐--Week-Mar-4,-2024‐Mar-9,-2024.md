@@ -1,9 +1,8 @@
 # Week Mar 4, 2024-Mar 9, 2024:
 Weekly Sprint Meeting Highlights
 
-This week, our team has made significant progress across various aspects of our project, demonstrating our commitment to enhancing functionality, improving user experience, and ensuring the robustness of our application. Below is a summary of the major accomplishments we've achieved during this sprint.
-Major Accomplishments
-
+This week, our team has made significant progress across various aspects of our project. Below is a summary of the accomplishments we've achieved during this sprint.
+# Accomplishments
     Enhanced Event Management and Browsing
         - Implemented unique event checks to avoid duplicates.
         - Improved the admin mode, allowing for better management and browsing of events.
@@ -42,12 +41,13 @@ Major Accomplishments
 
     bstahl9: 
          - Sign-up page refinements and event management features. This includes view attendees lists, browse events tweaks (US 02.04.01, US 02.07.01, US 02.09.01, 02.02.03, 01.09.01, )
+         - Data management and upload
          - Also contributed to database enhancements and fixed several bugs. This includes subcollections for users and events. 
          - Added QR scanner and began check in process user stories (US 02.01.01, US 01.07.01, US 01.01.01) 
          - Many UI improvements (consistency)
          - UI Mockups
          - Storyboard sequence diagram 
-         - documentation for all classes
+         - Documentation for all classes
 
     joseph8071: 
          - Worked on Firebase and database improvements, including loading states and error handling. 
@@ -62,4 +62,4 @@ Major Accomplishments
          - Implemented default initials for user profiles without a picture.
 
 # Looking Forward
-This week's sprint has seen our team make substantial progress across all fronts of the project, setting a solid foundation for future developments. Our focus on enhancing user experience, improving data management, and ensuring the robustness of our application has led to a productive sprint. Im 
+This week's sprint has seen our team make substantial progress across all fronts of the project for the deadline of PP3 Our focus going forward is discovering how to implement both location and notification user stories (US 03.02.01, US 01.03.01, US 02.03.01)

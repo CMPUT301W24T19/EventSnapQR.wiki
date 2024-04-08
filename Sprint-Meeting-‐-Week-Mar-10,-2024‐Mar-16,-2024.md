@@ -26,6 +26,7 @@ This week, our team focused on enhancing the event management and organization f
         - New UI look for organize event and event details (Text inputs) (US 02.02.03, US 01.07.01)
         - New tab layout for the browse events page to ensure the app has less menu diving (US 02.04.01)
         - YourEventFragment refactored to ManageEventActivity. (US 01.09.01, US 01.05.01, US 01.02.01)
+        - Adding date and time to events
      joseph:
         - Worked on QR page UI helped with navigation. (US 01.06.01, US 01.07.01, US 01.01.01, US 01.09.01)
 

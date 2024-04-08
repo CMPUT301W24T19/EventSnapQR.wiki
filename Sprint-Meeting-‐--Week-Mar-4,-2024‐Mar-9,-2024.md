@@ -42,8 +42,6 @@ This week, we worked on various issues ranging from front end user interface gli
          - implemented most Tests
          - implemented US 4.01.01 and 4.04.01
          - UI changes
-
- code functionality. 
          - unique event checks and fixing various bugs.
 
     bstahl9: 

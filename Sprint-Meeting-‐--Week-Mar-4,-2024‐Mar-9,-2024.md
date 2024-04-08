@@ -1,6 +1,7 @@
 # Week Mar 4, 2024-Mar 9, 2024:
 
 This week, our team has made significant progress across various aspects of our project. Below is a summary of the accomplishments we've achieved during this sprint.
+
 # Accomplishments
     Enhanced Event Management and Browsing
         - Implemented unique event checks to avoid duplicates.
@@ -19,7 +20,7 @@ This week, our team has made significant progress across various aspects of our 
         - Added functionality for users to upload profile pictures, including default initials for profiles without a picture.
 
     QR Code Functionality
-        - Worked extensively on QR code functionality, including generation, saving to the device, and implementing a QR scanner.
+        - Worked on QR code functionality, including generation, saving to the device, and implementing a QR scanner.
         - Enhanced event check-in process with QR codes, ensuring a smoother experience for event attendees.
 
     User Profile and Authentication
@@ -45,6 +46,8 @@ This week, our team has made significant progress across various aspects of our 
          - Added QR scanner and began check in process user stories (US 02.01.01, US 01.07.01, US 01.01.01) 
          - Many UI improvements (consistency)
          - UI Mockups
+         - Ensuring Max Attendees works (US 01.11.01)
+         - Changes to model design
          - Storyboard sequence diagram 
          - Documentation for all classes
 
@@ -61,4 +64,4 @@ This week, our team has made significant progress across various aspects of our 
          - Implemented default initials for user profiles without a picture.
 
 # Looking Forward
-This week's sprint has seen our team make substantial progress across all fronts of the project for the deadline of PP3 Our focus going forward is discovering how to implement both location and notification user stories (US 03.02.01, US 01.03.01, US 02.03.01)
+This week's sprint has seen our team make substantial progress, completing roughly half of the user stories at this point. Our focus going forward is discovering how to implement both location and notification user stories (US 03.02.01, US 01.03.01, US 02.03.01)

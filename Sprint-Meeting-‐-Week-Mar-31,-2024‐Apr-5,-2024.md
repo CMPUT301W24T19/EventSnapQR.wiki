@@ -47,3 +47,5 @@
         - Map fragment location positioning
         - Implemented tests
         - Notification polishing
+        - CRC cards
+        - Carousel polishing, made clickable
